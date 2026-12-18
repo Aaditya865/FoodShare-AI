@@ -1,0 +1,99 @@
+{
+  "app_name": "फूडब्रिज एआई",
+  "tagline": "वास्तविक समय भोजन पुनर्वितरण और रसद",
+  "welcome_back": "वापसी पर स्वागत है",
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "inventory": "इन्वेंटरी पोर्टल",
+    "donations": "दान",
+    "history": "इतिहास",
+    "analytics": "विश्लेषण",
+    "profile": "प्रोफ़ाइल",
+    "alerts": "अलर्ट",
+    "logout": "लॉग आउट",
+    "my_donations": "मेरे दान",
+    "nearby_ngos": "पास के एनजीओ",
+    "badges_rewards": "बैज और पुरस्कार",
+    "accepted_donations": "स्वीकृत दान",
+    "delivery_requests": "डिलीवरी अनुरोध",
+    "scheduled_deliveries": "अनुसूचित डिलीवरी",
+    "impact_karma": "प्रभाव और कर्म",
+    "manage_users": "उपयोगकर्ता प्रबंधन",
+    "master_ledger": "मास्टर दान खाता",
+    "transport_dispatches": "परिवहन प्रेषण"
+  },
+  "roles": {
+    "admin": "सिस्टम प्रशासक",
+    "business": "भागीदार व्यवसाय",
+    "ngo": "एनजीओ शेल्टर",
+    "individual": "व्यक्तिगत दाता",
+    "volunteer": "परिवहन राइडर"
+  },
+  "actions": {
+    "add_donation": "दान जोड़ें",
+    "view_inventory": "इन्वेंटरी देखें",
+    "history": "दान इतिहास",
+    "analytics": "विश्लेषण देखें",
+    "download_certificate": "ईएसजी प्रमाणपत्र डाउनलोड करें",
+    "post_surplus": "घर का अधिशेष भोजन पोस्ट करें",
+    "update_profile": "प्रोफ़ाइल अपडेट करें"
+  },
+  "kpi": {
+    "total_donations": "कुल दान",
+    "available_donations": "उपलब्ध दान",
+    "inventory_items": "इन्वेंटरी वस्तुएं",
+    "completed_pickups": "पूरे किए गए पिकअप",
+    "food_saved": "बचाया गया भोजन (किग्रा)",
+    "co2_avoided": "बचाई गई CO₂ (किग्रा)",
+    "tax_credit": "धारा 80G कर छूट (अनुमानित)",
+    "waste_prevented": "रोका गया भोजन अपशिष्ट (किग्रा)",
+    "operational_overview": "परिचालन अवलोकन",
+    "quick_actions": "त्वरित कार्रवाइयां",
+    "recent_donations": "हाल के दान",
+    "no_donations": "अभी तक कोई दान पोस्ट नहीं किया गया है।"
+  },
+  "dashboards": {
+    "personal_impact": "व्यक्तिगत प्रभाव अवलोकन",
+    "donations_posted": "पोस्ट किए गए दान",
+    "meals_contributed": "योगदान किए गए भोजन",
+    "hero_points": "हीरो अंक",
+    "accepted_donations_stat": "स्वीकृत दान",
+    "meals_distributed": "अनुमानित वितरित भोजन",
+    "deliveries_completed": "पूरी की गई डिलीवरी",
+    "distance_covered": "तय की गई दूरी",
+    "hours_volunteered": "स्वयंसेवा के घंटे",
+    "logistics_karma": "लॉजिस्टिक्स कर्म अंक",
+    "platform_management": "फूडब्रिज एआई प्लेटफॉर्म प्रबंधन",
+    "total_users": "कुल उपयोगकर्ता",
+    "businesses": "व्यवसाय",
+    "verified_ngos": "सत्यापित एनजीओ",
+    "individual_donors": "व्यक्तिगत दाता",
+    "transport_riders": "परिवहन राइडर",
+    "meals_served": "परोसा गया भोजन",
+    "current_location_region": "वर्तमान स्थान और परिचालन क्षेत्र"
+  },
+  "cards": {
+    "dispatch_tracker": "लाइव पिकअप और प्रेषण ट्रैकर",
+    "dispatch_subtitle": "वास्तविक समय स्वयंसेवक राइडर असाइनमेंट और एनजीओ डिलीवरी स्थिति",
+    "surplus_forecast": "एआई अधिशेष भोजन पूर्वानुमान और खराब होने का वर्गीकरण",
+    "surplus_subtitle": "7-दिवसीय अधिशेष और जोखिम पहचान के लिए एमएल भविष्यवाणियां",
+    "ai_insights": "स्मार्ट एआई इन्वेंटरी अंतर्दृष्टि",
+    "insights_subtitle": "वास्तविक समय खराब होने का जोखिम विश्लेषण और इन्वेंटरी स्वास्थ्य स्कोर",
+    "inventory_distribution": "इन्वेंटरी श्रेणी विवरण",
+    "category_chart": "श्रेणी के अनुसार स्टॉक मात्रा",
+    "gis_map": "लाइव पिकअप और परिवहन जीआईएस रसद मानचित्र"
+  },
+  "ml": {
+    "title": "एआई अधिशेष पूर्वानुमान और जोखिम",
+    "active": "एमएल मॉडल सक्रिय",
+    "prediction": "एमएल भविष्यवाणी",
+    "spoilage_risk": "खराब होने का जोखिम स्तर",
+    "forecasted_surplus": "7-दिवसीय अधिशेष पूर्वानुमान (किग्रा)",
+    "recommended_ngo": "सर्वश्रेष्ठ अनुशंसित एनजीओ मैच"
+  },
+  "pwa": {
+    "install_title": "फूडब्रिज ऐप इंस्टॉल करें",
+    "install_desc": "त्वरित ऑफ़लाइन पहुँच के लिए अपनी होम स्क्रीन पर फूडब्रिज एआई इंस्टॉल करें।",
+    "install_btn": "📲 ऐप इंस्टॉल करें"
+  }
+}

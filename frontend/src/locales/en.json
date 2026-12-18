@@ -1,0 +1,99 @@
+{
+  "app_name": "FoodBridge AI",
+  "tagline": "Real-Time Food Redistribution & Logistics",
+  "welcome_back": "Welcome back",
+  "nav": {
+    "dashboard": "Dashboard",
+    "inventory": "Inventory Portal",
+    "donations": "Donations",
+    "history": "History",
+    "analytics": "Analytics",
+    "profile": "Profile",
+    "alerts": "Alerts",
+    "logout": "Logout",
+    "my_donations": "My Donations",
+    "nearby_ngos": "Nearby NGOs",
+    "badges_rewards": "Badges & Rewards",
+    "accepted_donations": "Accepted Donations",
+    "delivery_requests": "Delivery Requests",
+    "scheduled_deliveries": "Scheduled Deliveries",
+    "impact_karma": "Impact & Karma",
+    "manage_users": "Manage Platform Users",
+    "master_ledger": "Master Donations Ledger",
+    "transport_dispatches": "Transport Dispatches"
+  },
+  "roles": {
+    "admin": "System Administrator",
+    "business": "Partner Business",
+    "ngo": "NGO Shelter",
+    "individual": "Individual Donor",
+    "volunteer": "Transport Rider"
+  },
+  "actions": {
+    "add_donation": "Add Donation",
+    "view_inventory": "View Inventory",
+    "history": "Donation History",
+    "analytics": "View Analytics",
+    "download_certificate": "Download ESG Certificate",
+    "post_surplus": "Post Home Surplus Food",
+    "update_profile": "Update Profile"
+  },
+  "kpi": {
+    "total_donations": "Total Donations",
+    "available_donations": "Available Donations",
+    "inventory_items": "Inventory Items",
+    "completed_pickups": "Completed Pickups",
+    "food_saved": "Food Saved (kg)",
+    "co2_avoided": "CO₂ Avoided (kg)",
+    "tax_credit": "Sec 80G Tax Credit (Est.)",
+    "waste_prevented": "Waste Prevented (kg)",
+    "operational_overview": "Operational Overview",
+    "quick_actions": "Quick Actions",
+    "recent_donations": "Recent Donations",
+    "no_donations": "No donations posted yet."
+  },
+  "dashboards": {
+    "personal_impact": "Personal Impact Overview",
+    "donations_posted": "Donations Posted",
+    "meals_contributed": "Meals Contributed",
+    "hero_points": "Hero Points",
+    "accepted_donations_stat": "Accepted Donations",
+    "meals_distributed": "Est. Meals Distributed",
+    "deliveries_completed": "Deliveries Completed",
+    "distance_covered": "Distance Covered",
+    "hours_volunteered": "Hours Volunteered",
+    "logistics_karma": "Logistics Karma Points",
+    "platform_management": "FoodBridge AI Platform Management",
+    "total_users": "Total Users",
+    "businesses": "Businesses",
+    "verified_ngos": "Verified NGOs",
+    "individual_donors": "Individual Donors",
+    "transport_riders": "Transport Riders",
+    "meals_served": "Meals Served",
+    "current_location_region": "Current Location & Operational Region"
+  },
+  "cards": {
+    "dispatch_tracker": "Live Pickup & Dispatch Tracker",
+    "dispatch_subtitle": "Real-time volunteer rider assignment & NGO delivery status",
+    "surplus_forecast": "AI Surplus Food Forecast & Spoilage Classifier",
+    "surplus_subtitle": "Scikit-Learn ML predictions for 7-day surplus & risk detection",
+    "ai_insights": "Smart AI Inventory Insights",
+    "insights_subtitle": "Real-time spoilage risk analysis & inventory health score",
+    "inventory_distribution": "Inventory Category Breakdown",
+    "category_chart": "Stock Quantity by Category",
+    "gis_map": "Live Pickup & Transport GIS Logistics Map"
+  },
+  "ml": {
+    "title": "AI Surplus Forecast & Risk",
+    "active": "ML Model Active",
+    "prediction": "ML Prediction",
+    "spoilage_risk": "Spoilage Risk Level",
+    "forecasted_surplus": "7-Day Surplus Forecast (kg)",
+    "recommended_ngo": "Best Recommended NGO Match"
+  },
+  "pwa": {
+    "install_title": "Install FoodBridge App",
+    "install_desc": "Install FoodBridge AI on your home screen for quick offline access.",
+    "install_btn": "📲 Install App"
+  }
+}
