@@ -1,5 +1,5 @@
 {
-  "app_name": "FoodBridge AI",
+  "app_name": "FoodShare AI",
   "tagline": "Real-Time Food Redistribution & Logistics",
   "welcome_back": "Welcome back",
   "nav": {
@@ -63,7 +63,7 @@
     "distance_covered": "Distance Covered",
     "hours_volunteered": "Hours Volunteered",
     "logistics_karma": "Logistics Karma Points",
-    "platform_management": "FoodBridge AI Platform Management",
+    "platform_management": "FoodShare AI Platform Management",
     "total_users": "Total Users",
     "businesses": "Businesses",
     "verified_ngos": "Verified NGOs",
@@ -92,8 +92,8 @@
     "recommended_ngo": "Best Recommended NGO Match"
   },
   "pwa": {
-    "install_title": "Install FoodBridge App",
-    "install_desc": "Install FoodBridge AI on your home screen for quick offline access.",
+    "install_title": "Install FoodShare App",
+    "install_desc": "Install FoodShare AI on your home screen for quick offline access.",
     "install_btn": "📲 Install App"
   }
 }

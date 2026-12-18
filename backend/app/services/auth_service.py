@@ -262,6 +262,14 @@ def seed_core_accounts(db: Session):
         },
     ]
 
+    if os.getenv("PUBLIC_DEMO") == "1":
+        for i, account in enumerate(accounts):
+            account["email"] = account["email"].replace("@foodbridge.com", "@foodshare.example.com")
+            profile = account["profile_data"]
+            if profile:
+                profile["phone"] = f"000000000{i}"
+                if "email" in profile:
+                    profile["email"] = account["email"]
     if not all(acc["password"] for acc in accounts):
         return False
 
@@ -366,7 +374,7 @@ def seed_core_accounts(db: Session):
                         pickup_address=d.get("pickup_address", b.address),
                         pickup_time=d.get("pickup_time", "Today (Flexible)"),
                         contact_person=d.get("contact_person", b.owner_name),
-                        phone=d.get("phone", b.phone),
+                        phone=b.phone if os.getenv("PUBLIC_DEMO") == "1" else d.get("phone", b.phone),
                         special_instructions=d.get("special_instructions", ""),
                         image_url=d.get("image_url"),
                         status=d.get("status", "Available")

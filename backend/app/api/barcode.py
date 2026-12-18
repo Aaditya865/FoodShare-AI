@@ -12,7 +12,7 @@ def get_product(barcode: str):
     response = requests.get(
         url,
         headers={
-            "User-Agent": "FoodBridgeAI/1.0"
+            "User-Agent": "FoodShareAI/1.0"
         },
         timeout=10
     )

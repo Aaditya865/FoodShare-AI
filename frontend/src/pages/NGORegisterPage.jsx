@@ -11,7 +11,7 @@ export default function NGORegisterPage() {
           </h1>
 
           <p className="text-gray-600 mt-3">
-            Join FoodBridge AI to connect with food donors, receive surplus food,
+            Join FoodShare AI to connect with food donors, receive surplus food,
             and help reduce food waste in your community.
           </p>
         </div>

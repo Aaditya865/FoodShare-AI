@@ -10,21 +10,21 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
-      includeAssets: ['favicon.ico', 'favicon.svg'],
+      includeAssets: ['favicon.svg'],
       manifest: {
-        short_name: "FoodBridge",
-        name: "FoodBridge AI - Surplus Food Redistribution System",
+        short_name: "FoodShare",
+        name: "FoodShare AI - Surplus Food Redistribution System",
         description: "AI-powered real-time surplus food redistribution, spoilage forecasting, and NGO logistics platform.",
         icons: [
           {
-            src: "favicon.ico",
-            sizes: "64x64 32x32 24x24 16x16",
-            type: "image/x-icon"
+            src: "favicon.svg",
+            sizes: "any",
+            type: "image/svg+xml"
           }
         ],
         start_url: "/",
         background_color: "#f8fafc",
-        theme_color: "#0f172a",
+        theme_color: "#123f34",
         display: "standalone",
         orientation: "portrait",
         categories: ["sustainability", "food", "logistics", "social-impact"]

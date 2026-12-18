@@ -133,7 +133,7 @@ export default function BusinessDashboard() {
     <DashboardLayout>
       <div className="max-w-7xl mx-auto space-y-6 sm:space-y-10">
         {/* Certificate Banner & Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-6 sm:mb-8 gap-4 bg-gradient-to-r from-slate-900 via-indigo-900 to-blue-900 p-4 sm:p-6 rounded-2xl sm:rounded-3xl text-white shadow-xl">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-6 sm:mb-8 gap-4 fs-banner bg-gradient-to-r from-slate-900 via-indigo-900 to-blue-900 p-4 sm:p-6 rounded-2xl sm:rounded-3xl text-white shadow-xl">
           <div>
             <div className="inline-block bg-amber-400/20 text-amber-300 text-[10px] sm:text-xs font-bold px-3 py-1 rounded-full mb-2 uppercase tracking-wider border border-amber-400/30">
               {t("roles.business")}

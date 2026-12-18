@@ -81,7 +81,7 @@ export default function VolunteerRegisterPage() {
             Volunteer & Rider Registration
           </h1>
           <p className="text-gray-600 mt-2 text-sm">
-            Join FoodBridge AI as a logistics rider to pick up food from donors and deliver to local NGOs.
+            Join FoodShare AI as a logistics rider to pick up food from donors and deliver to local NGOs.
           </p>
         </div>
 

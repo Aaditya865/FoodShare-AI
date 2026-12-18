@@ -80,7 +80,7 @@ export default function IndividualRegisterPage() {
             Household & Individual Registration
           </h1>
           <p className="text-gray-600 mt-2 text-sm">
-            Join FoodBridge AI as a community food donor to share excess meals from home or events.
+            Join FoodShare AI as a community food donor to share excess meals from home or events.
           </p>
         </div>
 

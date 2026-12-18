@@ -11,7 +11,7 @@ export default function BusinessRegisterPage() {
           </h1>
 
           <p className="text-gray-600 mt-3">
-            Join FoodBridge AI and start reducing food waste while helping your
+            Join FoodShare AI and start reducing food waste while helping your
             community.
           </p>
         </div>

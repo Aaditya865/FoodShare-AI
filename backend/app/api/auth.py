@@ -1,7 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from app.database.database import get_db
+import os
+from app.database.database import get_db, PUBLIC_DEMO
 from app.schemas.business import RegisterRequest
 from app.schemas.login import LoginRequest
 from app.services.auth_service import (
@@ -211,7 +212,7 @@ def get_demo_accounts():
             {
                 "role": "admin",
                 "label": "Super Admin",
-                "organization": "FoodBridge Operations Center",
+                "organization": "FoodShare Operations Center",
                 "email": "admin@foodbridge.com",
                 "badge": "System Master",
                 "description": "System telemetry, audit ledgers, analytics & user management"
@@ -220,8 +221,20 @@ def get_demo_accounts():
     }
 
 
+@router.post("/demo-login/{role}")
+def demo_login(role: str, db: Session = Depends(get_db)):
+    accounts = get_demo_accounts()["accounts"]
+    account = next((item for item in accounts if item["role"] == role), None)
+    if not PUBLIC_DEMO or not account:
+        raise HTTPException(status_code=404, detail="Demo unavailable")
+    return login(LoginRequest(email=account["email"].replace("@foodbridge.com", "@foodshare.example.com"),
+                             password=os.environ[f"DEMO_{role.upper()}_PASSWORD"]), db)
+
+
 @router.post("/seed-demo-accounts")
 def trigger_seed_demo_accounts(db: Session = Depends(get_db)):
+    if PUBLIC_DEMO:
+        raise HTTPException(status_code=403, detail="Use a new private browser session to reset")
     from app.services.auth_service import seed_core_accounts
     try:
         if not seed_core_accounts(db):

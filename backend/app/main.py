@@ -4,7 +4,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.database.database import Base, engine
+from app.database.database import Base, engine, get_db, PUBLIC_DEMO
 from app.models.user import User
 from app.models.business import Business
 from app.models.donation import Donation
@@ -30,7 +30,7 @@ from app.api.ml_routes import router as ml_router
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="FoodBridge AI API",
+    title="FoodShare AI API",
     description="AI-Based Food Redistribution System",
     version="1.0.0"
 )
@@ -42,6 +42,10 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"]
 )
+
+if PUBLIC_DEMO:
+    from app.database.demo import visitor_db
+    app.dependency_overrides[get_db] = visitor_db
 
 # Application Routers
 app.include_router(auth_router)
@@ -88,7 +92,8 @@ def init_default_accounts():
 @app.get("/health")
 def home():
     return {
-        "message": "Welcome to FoodBridge AI API",
+        "demo": PUBLIC_DEMO,
+        "message": "Welcome to FoodShare AI API",
         "status": "Backend Running Successfully"
     }
 

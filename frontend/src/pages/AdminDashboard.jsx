@@ -179,7 +179,7 @@ export default function AdminDashboard() {
         )}
 
         {/* Header Banner */}
-        <div className="bg-indigo-950 text-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-xl border border-indigo-900 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div className="fs-banner bg-indigo-950 text-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-xl border border-indigo-900 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
           <div>
             <span className="bg-indigo-500 text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
               🛡️ {t("roles.admin")}

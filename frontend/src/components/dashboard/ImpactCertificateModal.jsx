@@ -165,7 +165,7 @@ export default function ImpactCertificateModal({ isOpen, onClose, summary, busin
             {/* Signatures & Seal */}
             <div className="flex justify-between items-end pt-4 border-t border-gray-200 text-xs">
               <div>
-                <p className="font-bold text-gray-900">FoodBridge Digital Verification Ledger</p>
+                <p className="font-bold text-gray-900">FoodShare Digital Verification Ledger</p>
                 <p className="text-[10px] text-gray-400 font-mono">Cryptographic Hash: 8f9b...a17c</p>
               </div>
               <div className="text-right">
@@ -242,7 +242,7 @@ export default function ImpactCertificateModal({ isOpen, onClose, summary, busin
 
               <div className="text-right">
                 <div className="w-32 border-b-2 border-gray-800 mb-1 ml-auto"></div>
-                <p className="text-xs font-bold text-gray-800">FoodBridge AI Verification</p>
+                <p className="text-xs font-bold text-gray-800">FoodShare AI Verification</p>
                 <p className="text-xs text-gray-400">Zero Food Waste Compliance System</p>
               </div>
             </div>

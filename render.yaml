@@ -1,9 +1,11 @@
 services:
   - type: web
-    name: foodbridge-ai
+    name: foodshare-ai
     runtime: docker
     plan: free
     healthCheckPath: /health
     envVars:
       - key: SECRET_KEY
         generateValue: true
+      - key: PUBLIC_DEMO
+        value: "1"

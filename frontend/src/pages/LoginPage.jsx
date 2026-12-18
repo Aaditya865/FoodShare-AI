@@ -1,6 +1,7 @@
 import { Link, useNavigate } from "react-router-dom";
-import { useState } from "react";
+import { useState, useContext } from "react";
 import { loginUser } from "../services/authService";
+import {DemoContext} from "../demo";
 import api from "../services/api";
 import {
   Building2,
@@ -15,6 +16,7 @@ import {
 
 export default function LoginPage() {
   const navigate = useNavigate();
+  const walkthrough = useContext(DemoContext);
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -92,7 +94,7 @@ export default function LoginPage() {
     setErrorMessage("");
 
     try {
-      const response = await loginUser({
+      const response = roleKey && walkthrough ? (await api.post("/api/auth/demo-login/" + roleKey)).data : await loginUser({
         email: loginEmail,
         password: loginPassword,
       });
@@ -147,6 +149,7 @@ export default function LoginPage() {
   };
 
   const handleQuickLogin = (acc) => {
+    if (walkthrough) return executeLogin(null, null, acc.role);
     setEmail(acc.email);
     setPassword("");
     document.querySelector('input[autocomplete="current-password"], input[type="password"]')?.focus();
@@ -165,18 +168,18 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-950 flex items-center justify-center px-4 py-8">
+    <div className="min-h-screen fs-login flex items-center justify-center px-4 py-8">
       <div className="bg-white w-full max-w-5xl rounded-3xl shadow-2xl border border-gray-100 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
         {/* Left Column: Traditional Login Form */}
         <div className="lg:col-span-6 p-8 lg:p-10 flex flex-col justify-between">
           <div>
             <div className="flex items-center gap-2 mb-6">
               <span className="w-10 h-10 rounded-2xl bg-emerald-600 text-white flex items-center justify-center font-black text-xl shadow-md">
-                F
+                <Link to="/" aria-label="FoodShare AI home"><img src="/favicon.svg" alt="" /></Link>
               </span>
               <div>
                 <span className="font-extrabold text-xl tracking-tight text-gray-900">
-                  FoodBridge <span className="text-emerald-600">AI</span>
+                  FoodShare <span className="text-emerald-600">AI</span>
                 </span>
                 <span className="block text-[10px] uppercase tracking-wider font-semibold text-gray-400">
                   Redistribution Network
@@ -185,10 +188,10 @@ export default function LoginPage() {
             </div>
 
             <h1 className="text-2xl lg:text-3xl font-extrabold text-gray-900 mb-2">
-              Welcome Back
+              Welcome back
             </h1>
             <p className="text-gray-500 mb-6 text-sm">
-              Log in to your account or pick a demo account on the right.
+              Sign in to manage donations and pickups.
             </p>
 
             {errorMessage && (
@@ -272,7 +275,7 @@ export default function LoginPage() {
             </div>
 
             <p className="text-xs text-gray-500 mb-4 leading-relaxed">
-              Select an account to fill in its email, then enter the configured demo password.
+              {walkthrough ? "Open a role to explore your own temporary workspace. Use sample information only." : "Select an account and enter the configured demo password."}
             </p>
 
             {seedStatus && (
@@ -315,7 +318,7 @@ export default function LoginPage() {
                           {acc.org}
                         </p>
                         <p className="text-[10px] text-gray-400 font-mono truncate">
-                          {acc.email}
+                          {walkthrough ? acc.email.replace("@foodbridge.com", "@foodshare.example.com") : acc.email}
                         </p>
                       </div>
                     </div>
@@ -333,7 +336,7 @@ export default function LoginPage() {
                         <span>Connecting...</span>
                       ) : (
                         <>
-                          <span>Select</span>
+                          <span>{walkthrough ? "Open" : "Select"}</span>
                           <ArrowRight className="w-3 h-3" />
                         </>
                       )}
@@ -344,7 +347,7 @@ export default function LoginPage() {
             </div>
           </div>
 
-          <div className="mt-5 pt-4 border-t border-gray-200/60 flex items-center justify-between text-[11px] text-gray-400">
+          {!walkthrough && <div className="mt-5 pt-4 border-t border-gray-200/60 flex items-center justify-between text-[11px] text-gray-400">
             <span className="flex items-center gap-1">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
               Requires demo configuration
@@ -356,7 +359,7 @@ export default function LoginPage() {
             >
               Verify / Repair Accounts
             </button>
-          </div>
+          </div>}
         </div>
       </div>
     </div>

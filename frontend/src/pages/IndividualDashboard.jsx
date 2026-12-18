@@ -115,7 +115,7 @@ export default function IndividualDashboard() {
         ) : (
           <>
             {/* Top Welcome Banner */}
-            <div className="bg-gradient-to-r from-teal-700 via-emerald-600 to-cyan-700 rounded-2xl sm:rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+            <div className="fs-banner bg-gradient-to-r from-teal-700 via-emerald-600 to-cyan-700 rounded-2xl sm:rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
               <div>
                 <div className="inline-block bg-white/20 text-white text-[10px] sm:text-xs font-bold px-3 py-1 rounded-full mb-2 uppercase tracking-wider">
                   🌱 {t("roles.individual")}

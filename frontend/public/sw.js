@@ -1,4 +1,4 @@
-const CACHE_NAME = "foodbridge-v1";
+const CACHE_NAME = "foodshare-v2";
 const ASSETS_TO_CACHE = [
   "/",
   "/index.html",

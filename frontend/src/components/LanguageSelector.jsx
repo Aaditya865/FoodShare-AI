@@ -92,7 +92,7 @@ export default function LanguageSelector() {
       <div className="relative flex items-center gap-2 bg-white/90 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-200 shadow-sm hover:border-indigo-400 transition-all">
         <FaGlobe className="text-indigo-600 text-sm" />
         <select
-          value={i18n.language ? i18n.language.split("-")[0] : "en"}
+          aria-label="Language" value={i18n.language ? i18n.language.split("-")[0] : "en"}
           onChange={handleLanguageChange}
           className="bg-transparent text-xs font-extrabold text-slate-800 focus:outline-none cursor-pointer pr-1"
         >
@@ -105,7 +105,7 @@ export default function LanguageSelector() {
       </div>
 
       {/* PWA App Install Button - Automatically hidden once installed or in standalone mode */}
-      {!isStandalone && (
+      {!isStandalone && deferredPrompt && (
         <button
           onClick={handleInstallPWA}
           className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-xs px-3.5 py-2 rounded-xl transition-all shadow-sm flex items-center gap-2 cursor-pointer border border-emerald-400"

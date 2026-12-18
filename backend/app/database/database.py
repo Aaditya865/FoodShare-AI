@@ -13,7 +13,14 @@ load_dotenv()
 # Check if direct DATABASE_URL is provided (e.g. from Render/Railway/Heroku)
 env_db_url = os.getenv("DATABASE_URL")
 
-if env_db_url:
+PUBLIC_DEMO = os.getenv("PUBLIC_DEMO") == "1"
+if PUBLIC_DEMO:
+    import secrets
+    from app.database.demo import template
+    DATABASE_URL = "sqlite:///" + template.as_posix()
+    for role in ("ADMIN", "INDIVIDUAL", "BUSINESS", "NGO", "VOLUNTEER"):
+        os.environ[f"DEMO_{role}_PASSWORD"] = secrets.token_urlsafe(32)
+elif env_db_url:
     if env_db_url.startswith("postgres://"):
         env_db_url = env_db_url.replace("postgres://", "postgresql://", 1)
     DATABASE_URL = env_db_url
@@ -50,7 +57,7 @@ try:
     with engine.connect() as conn:
         pass
 except Exception:
-    if env_db_url:
+    if PUBLIC_DEMO or env_db_url:
         raise RuntimeError("Configured database unavailable") from None
     print("[INFO] Using SQLite fallback")
     DATABASE_URL = "sqlite:///./foodbridge.db"

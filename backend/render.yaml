@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: foodbridge-backend
+    name: foodshare-backend
     env: python
     rootDir: backend
     buildCommand: pip install -r requirements.txt

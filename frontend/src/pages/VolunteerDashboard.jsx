@@ -170,7 +170,7 @@ export default function VolunteerDashboard() {
         ) : (
           <>
             {/* Header Banner & Online Toggle */}
-            <div className="bg-slate-900 rounded-2xl sm:rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border border-slate-800">
+            <div className="fs-banner bg-slate-900 rounded-2xl sm:rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border border-slate-800">
               <div>
                 <div className="flex items-center gap-3 mb-2">
                   <span className="bg-amber-400 text-slate-900 font-extrabold text-[10px] sm:text-xs px-3 py-1 rounded-full uppercase tracking-wider">

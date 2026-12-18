@@ -1,3 +1,4 @@
+import { MenuGlyph } from "./MenuGlyph";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { getStoredJSON } from "../../utils/storage";
@@ -54,7 +55,7 @@ export default function IndividualSidebar({ collapsed, setCollapsed, mobileOpen,
           {(!collapsed || mobileOpen) && (
             <div>
               <h1 className="text-xl font-extrabold tracking-wide flex items-center gap-2">
-                <span>🌱</span> FoodBridge AI
+                FoodShare AI
               </h1>
               <p className="text-[10px] text-teal-200 font-semibold tracking-wider uppercase mt-0.5">
                 {t("roles.individual")}
@@ -90,7 +91,7 @@ export default function IndividualSidebar({ collapsed, setCollapsed, mobileOpen,
                 }`
               }
             >
-              <span className="text-xl">{item.icon}</span>
+              <span className="text-xl"><MenuGlyph path={item.path} /></span>
               {(!collapsed || mobileOpen) && <span className="text-sm font-medium">{item.name}</span>}
             </NavLink>
           ))}

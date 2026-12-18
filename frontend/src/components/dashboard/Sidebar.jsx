@@ -1,3 +1,4 @@
+import { MenuGlyph } from "./MenuGlyph";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { getStoredJSON } from "../../utils/storage";
@@ -64,7 +65,7 @@ export default function Sidebar({ collapsed, setCollapsed, mobileOpen, setMobile
         >
           {(!collapsed || mobileOpen) && (
             <h1 className="text-2xl font-bold">
-              FoodBridge AI
+              FoodShare AI
             </h1>
           )}
 
@@ -96,7 +97,7 @@ export default function Sidebar({ collapsed, setCollapsed, mobileOpen, setMobile
                 }`
               }
             >
-              <span>{item.icon}</span>
+              <span><MenuGlyph path={item.path} /></span>
               {(!collapsed || mobileOpen) && <span>{item.name}</span>}
             </NavLink>
           ))}
